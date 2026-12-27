@@ -6,61 +6,97 @@
   <title>AWS Student Builder Group – AIUB</title>
   <meta name="description" content="AWS Student Builder Group at American International University-Bangladesh. Website coming soon.">
   <meta property="og:title" content="AWS Student Builder Group – AIUB">
-  <meta property="og:description" content="Website coming soon.">
-  <meta property="og:image" content="footer.png">
-  <meta name="theme-color" content="#161d29">
-  <link rel="icon" href="logo.jpg">
+  <meta property="og:description" content="A student community at AIUB for people who want to get hands-on with the cloud. Website coming soon.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://awsbuildersaiub.github.io/">
+  <meta property="og:image" content="https://awsbuildersaiub.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="sheet">
-    <header class="row bar">
-      <div class="mark"><img src="logo.jpg" alt="AWS Student Builder Group logo"></div>
-      <a class="name" href="#">AWS Student Builder Group<span>/ AIUB</span></a>
-      <div class="tag">Coming soon</div>
-    </header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="dot" viewBox="0 0 10 10"><circle cx="5" cy="5" r="2.3"/></symbol>
+    <symbol id="trio" viewBox="0 0 10 10"><circle cx="5" cy="3.3" r="1.65"/><circle cx="3.2" cy="6.5" r="1.65"/><circle cx="6.8" cy="6.5" r="1.65"/></symbol>
+    <symbol id="link" viewBox="0 0 10 10"><circle cx="3.4" cy="3.4" r="1.45"/><circle cx="6.6" cy="6.6" r="1.45"/><path d="M3.4 3.4L6.6 6.6" stroke="#000" stroke-width="1.5"/></symbol>
+    <symbol id="ring" viewBox="0 0 10 10"><circle cx="3" cy="3" r="1.5"/><circle cx="7" cy="3" r="1.5"/><circle cx="3" cy="7" r="1.5"/><circle cx="7" cy="7" r="1.5"/><path d="M3 3H7V7H3z" fill="none" stroke="#000" stroke-width="1.5"/></symbol>
+    <symbol id="hub" viewBox="0 0 10 10"><circle cx="5" cy="5" r="1.8"/><circle cx="2.6" cy="2.6" r="1.1"/><circle cx="7.4" cy="2.6" r="1.1"/><circle cx="2.6" cy="7.4" r="1.1"/><circle cx="7.4" cy="7.4" r="1.1"/></symbol>
+    <symbol id="halves" viewBox="0 0 10 10"><path d="M2 2a3 3 0 0 1 0 6zM8 2a3 3 0 0 0 0 6z"/></symbol>
+  </svg>
 
-    <main>
-      <section class="row hero">
-        <div class="hero-copy">
-          <p class="kicker">American International University-Bangladesh</p>
-          <h1>Learn. Build. Ship on <mark>AWS</mark>.</h1>
-          <p class="lede">A student community at AIUB for people who want to get hands-on with the cloud. Workshops, projects and peers.</p>
-          <a class="join" href="https://www.meetup.com/aws-sbg-at-american-international-university-bangladesh/" target="_blank" rel="noopener">Join on Meetup <span aria-hidden="true">↗</span></a>
-          <p class="soon">Our website is on the way<span class="cursor" aria-hidden="true"></span></p>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><svg class="mark" viewBox="0 0 5 5" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6200" d="M0 1h1v1h-1zM0 3h1v1h-1z"/><path fill="#a6360d" d="M0 0h1v1h-1zM0 2h1v1h-1zM0 4h1v1h-1z"/><path fill="#6ee750" d="M1 0h1v1h-1zM1 2h1v1h-1zM1 4h1v1h-1z"/><path fill="#3b4400" d="M1 1h1v1h-1zM1 3h1v1h-1z"/><path fill="#0578ff" d="M2 1h1v1h-1zM2 3h1v1h-1z"/><path fill="#013357" d="M2 0h1v1h-1zM2 2h1v1h-1zM2 4h1v1h-1z"/><path fill="#b052ff" d="M3 0h1v1h-1zM3 2h1v1h-1zM3 4h1v1h-1z"/><path fill="#580e98" d="M3 1h1v1h-1zM3 3h1v1h-1z"/><path fill="#ff4d8b" d="M4 1h1v1h-1zM4 3h1v1h-1z"/><path fill="#8f0a3e" d="M4 0h1v1h-1zM4 2h1v1h-1zM4 4h1v1h-1z"/></svg><span class="group">AWS Student Builder Group</span><span class="place">AIUB</span></a>
+      <nav aria-label="Main"><a href="/team/"><span>Core </span>team</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero"><div class="wrap">
+      <div class="copy">
+        <h1>Learn and build on AWS, together.</h1>
+        <p class="lede">We’re a student community at American International University-Bangladesh. Membership is free and open to AIUB students from every department.</p>
+        <p class="actions">
+          <a class="button" href="https://www.meetup.com/aws-sbg-at-american-international-university-bangladesh/" target="_blank" rel="noopener">Join on Meetup</a>
+          <a href="https://www.facebook.com/AWSBuildersAIUB" target="_blank" rel="noopener">Follow on Facebook</a>
+        </p>
+      </div>
+      <div class="tiles" aria-hidden="true">
+        <i class="purple" style="grid-area:1/3"><svg><use href="#trio"/></svg></i>
+        <i class="green" style="grid-area:2/2"><svg><use href="#ring"/></svg></i>
+        <i style="grid-area:2/4"><svg class="" viewBox="0 0 5 5" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6200" d="M0 1h1v1h-1zM0 3h1v1h-1z"/><path fill="#a6360d" d="M0 0h1v1h-1zM0 2h1v1h-1zM0 4h1v1h-1z"/><path fill="#6ee750" d="M1 0h1v1h-1zM1 2h1v1h-1zM1 4h1v1h-1z"/><path fill="#3b4400" d="M1 1h1v1h-1zM1 3h1v1h-1z"/><path fill="#0578ff" d="M2 1h1v1h-1zM2 3h1v1h-1z"/><path fill="#013357" d="M2 0h1v1h-1zM2 2h1v1h-1zM2 4h1v1h-1z"/><path fill="#b052ff" d="M3 0h1v1h-1zM3 2h1v1h-1zM3 4h1v1h-1z"/><path fill="#580e98" d="M3 1h1v1h-1zM3 3h1v1h-1z"/><path fill="#ff4d8b" d="M4 1h1v1h-1zM4 3h1v1h-1z"/><path fill="#8f0a3e" d="M4 0h1v1h-1zM4 2h1v1h-1zM4 4h1v1h-1z"/></svg></i>
+        <i class="orange" style="grid-area:3/1"><svg><use href="#link"/></svg></i>
+        <i class="blue" style="grid-area:3/3"><svg><use href="#hub"/></svg></i>
+        <i class="pink" style="grid-area:4/2"><svg><use href="#halves"/></svg></i>
+        <i class="green" style="grid-area:4/4"><svg><use href="#dot"/></svg></i>
+        <i class="purple" style="grid-area:5/3"><svg><use href="#link"/></svg></i>
+      </div>
+    </div></section>
+
+    <section class="wrap what" aria-label="What we do">
+      <article><h2>Learn</h2><p>Workshops and study tracks, from cloud basics to serverless and AI.</p></article>
+      <article><h2>Build</h2><p>Real projects on AWS, built together with teammates and mentors.</p></article>
+      <article><h2>Connect</h2><p>Meet students, alumni and builders from the wider cloud community.</p></article>
+    </section>
+
+    <p class="wrap soon">Our full website is coming soon.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-main">
+        <div class="f-about">
+          <a class="brand" href="/"><svg class="mark" viewBox="0 0 5 5" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6200" d="M0 1h1v1h-1zM0 3h1v1h-1z"/><path fill="#a6360d" d="M0 0h1v1h-1zM0 2h1v1h-1zM0 4h1v1h-1z"/><path fill="#6ee750" d="M1 0h1v1h-1zM1 2h1v1h-1zM1 4h1v1h-1z"/><path fill="#3b4400" d="M1 1h1v1h-1zM1 3h1v1h-1z"/><path fill="#0578ff" d="M2 1h1v1h-1zM2 3h1v1h-1z"/><path fill="#013357" d="M2 0h1v1h-1zM2 2h1v1h-1zM2 4h1v1h-1z"/><path fill="#b052ff" d="M3 0h1v1h-1zM3 2h1v1h-1zM3 4h1v1h-1z"/><path fill="#580e98" d="M3 1h1v1h-1zM3 3h1v1h-1z"/><path fill="#ff4d8b" d="M4 1h1v1h-1zM4 3h1v1h-1z"/><path fill="#8f0a3e" d="M4 0h1v1h-1zM4 2h1v1h-1zM4 4h1v1h-1z"/></svg><span class="group">AWS Student Builder Group</span><span class="place">AIUB</span></a>
+          <p>An independent, student-run community at American International University-Bangladesh.</p>
+          <address>AIUB Permanent Campus, Kuratoli, Dhaka</address>
         </div>
-        <div class="mosaic" aria-hidden="true">
-          <i></i><i class="on"></i><i></i><i></i>
-          <i></i><i></i><i></i><i></i>
-          <i></i><i></i><i class="on w2"></i>
-          <i></i><i></i>
-          <i></i><i></i><i></i><i></i>
-        </div>
-      </section>
-
-      <section class="row cells" aria-label="What we do">
-        <article class="cell"><h2>learn</h2><p>Workshops and study tracks, from cloud basics to serverless and AI.</p></article>
-        <article class="cell"><h2>build</h2><p>Real projects on AWS, built together with teammates and mentors.</p></article>
-        <article class="cell"><h2>connect</h2><p>Meet students, alumni and builders from the wider cloud community.</p></article>
-      </section>
-    </main>
-
-    <footer>
-      <div class="row f-main">
-        <img src="footer.png" alt="American International University-Bangladesh (AIUB) – AWS Student Builder Group">
-        <nav class="f-links" aria-label="Community links">
-          <a href="https://www.facebook.com/AWSBuildersAIUB" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://www.meetup.com/aws-sbg-at-american-international-university-bangladesh/" target="_blank" rel="noopener">Meetup</a>
+        <nav aria-labelledby="f-community">
+          <h2 id="f-community">Community</h2>
+          <ul>
+            <li><a href="https://www.meetup.com/aws-sbg-at-american-international-university-bangladesh/" target="_blank" rel="noopener">Meetup</a></li>
+            <li><a href="https://www.facebook.com/AWSBuildersAIUB" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-group">
+          <h2 id="f-group">Group</h2>
+          <ul>
+            <li><a href="/team/">Core team</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+          </ul>
         </nav>
       </div>
       <div class="f-base">
-        <span>© 2026 AWS Student Builder Group – AIUB</span>
-        <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · Not an official AWS website</span>
+        <p>© 2026 AWS Student Builder Group – AIUB</p>
+        <p>Not an official AWS website. AWS is a trademark of Amazon.com, Inc. or its affiliates.</p>
       </div>
-    </footer>
-  </div>
+    </div>
+  </footer>
 </body>
 </html>
